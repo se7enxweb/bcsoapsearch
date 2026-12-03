@@ -6,6 +6,7 @@ class bcsoapsearchInfo
         return array(
              'Name' => "BCSoapSearch",
              'Version' => "0.1",
+             'Official status' => "Deprecated",
              'Copyright' => "Copyright (C) 2007-2009 Brookins Consulting",
              'Author' => "Brookins Consulting",
              'License' => "GNU General Public License v2.0 or greater at your option",

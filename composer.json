@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/bcsoapsearch",
+    "description": "bcsoapsearch is an extension to eZ Publish which cleanly provides solutions by providing a simple soap webservice search of eZ Publish website content through t",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/bcsoapsearch",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/bcsoapsearch/issues",
+        "source": "https://github.com/se7enxweb/bcsoapsearch"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "deprecated" },
+        "installer-name": "bcsoapsearch",
+        "exponential-extension-name": "bcsoapsearch",
+        "ezpublish-legacy-extension-name": "bcsoapsearch"
+    }
+}
